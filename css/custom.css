@@ -21,8 +21,11 @@
    =================================================================== */
 
 :root {
-  --lp-accent: #4158c8;   /* 页码、页码悬停（偏蓝的蓝紫） */
-  --lp-footer: #3b4b9b;   /* 页脚底色（偏蓝的蓝紫） */
+  --lp-pager-bg: #7fc8f5;      /* 当前页码：浅蓝底 */
+  --lp-pager-fg: #103a57;      /* 当前页码：深蓝字 */
+  --lp-pager-hover: #5fb6ee;   /* 页码悬停：稍深的浅蓝 */
+  --lp-footer-bg: #ffffff;     /* 页脚：白底 */
+  --lp-footer-fg: #8c8c8c;     /* 页脚：浅灰字 */
 }
 
 /* ---------- 1) 正文可读性 ---------- */
@@ -71,23 +74,49 @@
   );
 }
 
-/* ---------- 3) 页码 / 页脚：青绿 → 蓝紫 ---------- */
+/* ---------- 3) 页码：浅蓝底 + 深蓝字；页脚：白底 + 浅灰字 ---------- */
 #pagination .page-number.current {
-  background: var(--lp-accent) !important;
-  color: #fff !important;
+  background: var(--lp-pager-bg) !important;
+  color: var(--lp-pager-fg) !important;
+  font-weight: 600;
 }
 
 #pagination .pagination > *:not(.space):hover,
 #pagination .pagination > *:not(.space):focus {
-  background: var(--lp-accent) !important;
-  color: #fff !important;
+  background: var(--lp-pager-hover) !important;
+  color: var(--lp-pager-fg) !important;
 }
 
 #footer {
-  background-color: var(--lp-footer) !important;
+  background-color: var(--lp-footer-bg) !important;
+  border-top: 1px solid rgba(0, 0, 0, 0.06);
 }
 
-/* 页脚原本盖一层 30% 黑遮罩，去掉它，让蓝紫显示为本色 */
+/* 页脚原本盖一层 30% 黑遮罩，去掉它，让白底显示为本色 */
 #footer::before {
   background-color: rgba(0, 0, 0, 0) !important;
+}
+
+/* 白底上原来的白字要换成浅灰（含链接、版权、自定义文本） */
+#footer,
+#footer > *,
+#footer a,
+#footer .copyright,
+#footer .framework-info,
+#footer .footer_custom_text {
+  color: var(--lp-footer-fg) !important;
+}
+
+#footer a:hover {
+  color: #5fb6ee !important;
+}
+
+/* 深色模式下白底太扎眼，换成深底 + 同样的浅灰字 */
+html[data-theme='dark'] #footer {
+  background-color: #1c1c1e !important;
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+html[data-theme='dark'] #footer a:hover {
+  color: #7fc8f5 !important;
 }
