@@ -25,7 +25,7 @@
   --lp-pager-fg: #103a57;      /* 当前页码：深蓝字 */
   --lp-pager-hover: #5fb6ee;   /* 页码悬停：稍深的浅蓝 */
   --lp-footer-bg: #ffffff;     /* 页脚：白底 */
-  --lp-footer-fg: #8c8c8c;     /* 页脚：浅灰字 */
+  --lp-footer-fg: #a8a8a8;     /* 页脚：浅灰字（更淡） */
 }
 
 /* ---------- 1) 正文可读性 ---------- */
@@ -97,7 +97,7 @@
   background-color: rgba(0, 0, 0, 0) !important;
 }
 
-/* 白底上原来的白字要换成浅灰（含链接、版权、自定义文本） */
+/* 白底上原来的白字要换成浅灰（含链接、版权、自定义文本），并整体缩小一号 */
 #footer,
 #footer > *,
 #footer a,
@@ -105,6 +105,14 @@
 #footer .framework-info,
 #footer .footer_custom_text {
   color: var(--lp-footer-fg) !important;
+}
+
+#footer .footer-other,
+#footer .copyright,
+#footer .footer_custom_text,
+#footer .framework-info {
+  font-size: 12.5px !important;
+  line-height: 1.85 !important;
 }
 
 #footer a:hover {
