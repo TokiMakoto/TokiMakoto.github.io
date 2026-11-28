@@ -28,31 +28,6 @@
   --lp-footer-fg: #a8a8a8;     /* 页脚：浅灰字（更淡） */
 }
 
-/* ===================================================================
-   2026-11-28 首页版式 index_layout: 5 的封面处理
-   主题默认给封面盖一层 3px 毛玻璃，会把插画糊掉；这里改成
-   不使用模糊，只用「上浅下深」的渐变压暗，让封面保持清晰、标题仍然可读
-   （切回 layout 1/6 时这段不起作用）
-   =================================================================== */
-#recent-posts .recent-post-item .post_cover::before {
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
-  background: linear-gradient(
-    180deg,
-    rgba(0, 0, 0, 0.02) 0%,
-    rgba(0, 0, 0, 0.1) 45%,
-    rgba(0, 0, 0, 0.5) 74%,
-    rgba(0, 0, 0, 0.78) 100%
-  ) !important;
-}
-
-/* 文字从「垂直居中」改为「压在封面底部」，配合上面的渐变，标题更清楚 */
-#recent-posts .recent-post-item > .recent-post-info:not(.no-cover) {
-  top: auto !important;
-  bottom: 0 !important;
-  transform: none !important;
-  padding: 24px 30px 20px !important;
-}
 /* ---------- 1) 正文可读性 ---------- */
 #article-container {
   font-size: 16px;
