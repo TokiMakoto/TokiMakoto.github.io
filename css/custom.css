@@ -89,7 +89,7 @@
 
 #footer {
   background-color: var(--lp-footer-bg) !important;
-  border-top: 1px solid rgba(0, 0, 0, 0.06);
+  border-top: none !important;
 }
 
 /* 页脚原本盖一层 30% 黑遮罩，去掉它，让白底显示为本色 */
@@ -122,7 +122,7 @@
 /* 深色模式下白底太扎眼，换成深底 + 同样的浅灰字 */
 html[data-theme='dark'] #footer {
   background-color: #1c1c1e !important;
-  border-top-color: rgba(255, 255, 255, 0.08);
+  border-top: none !important;
 }
 
 html[data-theme='dark'] #footer a:hover {
