@@ -6,7 +6,7 @@
   <link href="http://example.com/atom.xml" rel="self"/>
   
   <link href="http://example.com/"/>
-  <updated>2026-11-22T18:37:30.593Z</updated>
+  <updated>2026-11-29T06:21:30.513Z</updated>
   <id>http://example.com/</id>
   
   <author>
@@ -15,6 +15,35 @@
   </author>
   
   <generator uri="https://hexo.io/">Hexo</generator>
+  
+  <entry>
+    <title>如同星座：《小金井荘と金色の揚羽蝶》</title>
+    <link href="http://example.com/post/a3c9c09d.html"/>
+    <id>http://example.com/post/a3c9c09d.html</id>
+    <published>2026-11-29T12:00:00.000Z</published>
+    <updated>2026-11-29T06:21:30.513Z</updated>
+    
+    <content type="html"><![CDATA[<link rel="stylesheet" class="aplayer-secondary-style-marker" href="\assets\css\APlayer.min.css"><script src="\assets\js\APlayer.min.js" class="aplayer-secondary-script-marker"></script><script>var meting_api='https://api.injahow.cn/meting/?server=:server&type=:type&id=:id&r=:r'</script><script class="meting-secondary-script-marker" src="\assets\js\Meting.min.js"></script><p>　　本来前几年sprite半死不活的，硬是靠众筹活下来了，活下来之后就是经典的上岸剧情，开始卖全年龄作品，导致近几年风评很差。其实这年头哪家都一样，都想上岸或者搞搞页游手游赚钱。本来sprite严格来说就恋选巧和苍彼两作，一直搞衍生作搞得也不行，复活后铁了心要搞全年龄新作了，恐怕日后就算有苍彼IF或者EX3之类的也很大可能是全年龄了。本作也是一样，作为sprite的15周年纪念作品被寄予厚望，可惜本身实力不够。</p><p>　　本作是一个类似家族计画的关于亲情和家人的故事，整个故事其实就讲了一件事：一栋快要塌的老房子到底要不要卖给出了高价的房产中介。这个话题不算特别难展开，写一写合租故事，过往回忆，建筑历史，宿舍保卫战，最后再加一点悬疑小秘密就是了，不过本作并没有讲好一个故事。</p><hr><div class="note warning simple"><p>以下部分内容涉及剧透</p></div><img src="https://files.seeusercontent.com/2026/11/29/Slu1/2026112901.webp" alt="2026112901.webp" /><p>　　舞台是神奈川稻村崎的一栋老出租屋「小金井荘」。房子建在海边高台上，回家要爬三百级台阶，院子里有一棵去世的爷爷亲手种下的樱花树。主人公小金井悠斗的父母十二年前因事故去世，家里只剩奶奶喜代、妹妹姬菜和几位房客，靠房租勉强度日，水电和空调都随时可能坏掉。</p><p>　　故事从六月的一个下午开始。大正不动产的课长新谷上门，报出一个精确到个位的收购价——一亿五千六百五十万零三百八十八日元，还许诺给每位住户七十万日元的搬家费。就算如此高价，奶奶听完后还是回绝了。</p><p>　　新谷被赶走后没有离开，而是在门口拉住悠斗，说”你们还是去劝劝奶奶比较好吧”。悠斗想了想奶奶的腰、想到随时会坏的热水器，凑到他耳边低声说了一句”我是支持您的”——然后两个人偷偷交换了电话，瞒着奶奶。故事的核心冲突就这样在开场几分钟里定下了：奶奶不想卖房，孙辈犹豫想卖。</p><img src="https://files.seeusercontent.com/2026/11/29/pY3p/2026112902.webp" alt="2026112902.webp" /><p>　　几天后，悠斗瞒着奶奶去见新谷。新谷摊出资料、报出金额，但谈的不太顺利。考虑到生活拮据，房屋的修缮都是问题，悠斗和妹妹商量后逐渐演变成家庭内部的路线之争：奶奶守住房子，姬菜主张置换，悠斗夹在中间，住户们还不知情。到最后奶奶放弃坚持，拿出产权证，正好让悠斗兄妹在机缘巧合下发现了过去的事情。</p><p>　　原来，爷爷当年为了修那条通往家门口的私道，被人污蔑以权谋私，最终投海自尽，死前一直坚持这条路是为了大家才修的，希望大家今后也能一直用下去。 这条私道正是今天这栋房子能卖一亿五千万的理由之一。 这才是奶奶坚持不卖的真正原因：卖房等于承认当年对他的那些批评。到最后，所有人都打消了卖房的念头，愿意努力一把共度难关。</p><img src="https://files.seeusercontent.com/2026/11/29/w9fZ/2026112903.webp" alt="2026112903.webp" /><hr><p>　　其实就是这样一个很简单的故事，但很多地方处理的都不好。建筑本身承载着老人多年的回忆，这种相当显然易见的事连提都不提，把奶奶刻画出一个古板的角色，显得主人公过于人机了，不知道的还真以为不想卖房有什么家族秘密呢。换句话说，兄妹在和奶奶彼此相依为命的情况下，居然安排兄妹一直不理解奶奶为什么不愿意卖掉小金井庄，连玩家都能明白的事情，角色都想不明白。直接导致卖房的话题完全调动不起情绪，这个情况下谈什么家人，显得非常滑稽。到最后几位住户自爆黑历史，一个个的喊着什么家人啊，回忆啊之类的抱在一起，过于幽默了。在卖房的主线脉络里掺杂一些住户的故事，最后打算串在一起，但结合的不好，从故事的角度看，是一部失败的作品。不过，本作的音乐和美术都还不错，演出也非常棒，但总的来说，是一部浮于表面，内核经不起推敲的作品。</p>]]></content>
+    
+    
+    <summary type="html">翩翩蝴蝶，飞向星空</summary>
+    
+    
+    
+    <category term="游戏" scheme="http://example.com/categories/%E6%B8%B8%E6%88%8F/"/>
+    
+    
+    <category term="游戏" scheme="http://example.com/tags/%E6%B8%B8%E6%88%8F/"/>
+    
+    <category term="galgame" scheme="http://example.com/tags/galgame/"/>
+    
+    <category term="sprite" scheme="http://example.com/tags/sprite/"/>
+    
+    <category term="四葩" scheme="http://example.com/tags/%E5%9B%9B%E8%91%A9/"/>
+    
+    <category term="鈴森" scheme="http://example.com/tags/%E9%88%B4%E6%A3%AE/"/>
+    
+  </entry>
   
   <entry>
     <title>WingsMS圣骑士环破伤害计算器</title>
